@@ -1,7 +1,7 @@
 # GRUPPKONTRAKT Grupp 7
 
 
-Ambitionsnivå:
+Ambitionsnivå
 	* Vi vill ge ett konceptförslag av förändringar som känns mer användbar än 
 skärmarnas nuvarande funktion. 
 
