@@ -1,1 +1,1 @@
-Welcome to the Projektarbete_grupp7_infoscreens wiki!
+### Målet med det här projektet är att ge skärmarna utanför och innanför receptionen ett större värde!
